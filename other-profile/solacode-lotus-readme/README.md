@@ -80,7 +80,7 @@
     <img alt="MD Converter: Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows." src="assets/card-md-converter-light.svg" width="32%">
   </picture>
 </a>
-<a href="https://chemify-pi.vercel.app/">
+<a href="https://chemify.solaymanbuilds.com">
   <picture>
     <source media="(prefers-color-scheme: dark)"  srcset="assets/card-chemify-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/card-chemify-light.svg">

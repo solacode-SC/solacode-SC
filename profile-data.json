@@ -351,9 +351,9 @@
       "badge": "Science Lab",
       "subtitle": "Zero-Dependency Periodic Table & Reaction Studio",
       "repo_slug": "chemify",
-      "repo_url": "https://chemify-pi.vercel.app/",
-      "live_url": "https://chemify-pi.vercel.app/",
-      "display_url": "chemify-pi.vercel.app",
+      "repo_url": "https://chemify.solaymanbuilds.com",
+      "live_url": "https://chemify.solaymanbuilds.com",
+      "display_url": "chemify.solaymanbuilds.com",
       "description": "Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators.",
       "description_lines": [
         "Zero-dependency periodic table,",

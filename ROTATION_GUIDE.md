@@ -24,7 +24,7 @@ All **8 profile templates** highlight the same 6 live production applications po
 | **03** | **Lazy Equation** | `Interactive` | Interactive digital museum and real-time canvas sandbox for exploring and visualizing math and physics formulas. | `React` `TypeScript` `Fastify` `Canvas` | [lazyequation.solaymanbuilds.com ↗](https://lazyequation.solaymanbuilds.com) |
 | **04** | **Xstudio** | `PDF Toolkit` | Local-first, privacy-focused PDF toolkit featuring 9 utilities (split, merge, compress, rotate, PDF↔images, PDF-to-DOCX) with zero data retention. | `Next.js` `FastAPI` `PyMuPDF` `Docker` | [xstudio.solaymanbuilds.com ↗](https://xstudio.solaymanbuilds.com) |
 | **05** | **MD Converter** | `AI Utility` | Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows. | `Next.js` `FastAPI` `Tailwind` `Docker` | [mdconverter.solaymanbuilds.com ↗](https://mdconverter.solaymanbuilds.com) |
-| **06** | **Chemify** | `Science Lab` | Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators. | `HTML` `CSS` `JavaScript` | [chemify-pi.vercel.app ↗](https://chemify-pi.vercel.app/) |
+| **06** | **Chemify** | `Science Lab` | Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators. | `HTML` `CSS` `JavaScript` | [chemify.solaymanbuilds.com ↗](https://chemify.solaymanbuilds.com) |
 
 ---
 

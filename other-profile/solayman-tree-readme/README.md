@@ -80,7 +80,7 @@
 </tr>
 <tr>
   <td width="50%"><a href="https://mdconverter.solaymanbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-md-converter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-md-converter-light.svg"><img alt="Project #05 MD Converter — Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows." src="assets/card-md-converter-dark.svg" width="100%"></picture></a></td>
-  <td width="50%"><a href="https://chemify-pi.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chemify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-chemify-light.svg"><img alt="Project #06 Chemify — Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators." src="assets/card-chemify-dark.svg" width="100%"></picture></a></td>
+  <td width="50%"><a href="https://chemify.solaymanbuilds.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chemify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-chemify-light.svg"><img alt="Project #06 Chemify — Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators." src="assets/card-chemify-dark.svg" width="100%"></picture></a></td>
 </tr>
 </table>
 
@@ -93,7 +93,7 @@
   <a href="https://lazyequation.solaymanbuilds.com"><b>[ 03 · Lazy Equation ↗ ]</b></a> &nbsp;•&nbsp;
   <a href="https://xstudio.solaymanbuilds.com"><b>[ 04 · Xstudio ↗ ]</b></a> &nbsp;•&nbsp;
   <a href="https://mdconverter.solaymanbuilds.com"><b>[ 05 · MD Converter ↗ ]</b></a> &nbsp;•&nbsp;
-  <a href="https://chemify-pi.vercel.app/"><b>[ 06 · Chemify ↗ ]</b></a>
+  <a href="https://chemify.solaymanbuilds.com"><b>[ 06 · Chemify ↗ ]</b></a>
 </p>
 
 <br>
