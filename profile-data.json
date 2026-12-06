@@ -4,9 +4,9 @@
     "interval_hours": 12,
     "cron": "0 */12 * * *",
     "mode": "sequential",
-    "current_theme": "solacode-lilypond",
-    "current_index": 0,
-    "last_rotated": "2026-12-06T05:43:55.181302+00:00",
+    "current_theme": "profile-readme-garden",
+    "current_index": 1,
+    "last_rotated": "2026-12-06T19:51:28.376477+00:00",
     "collection": [
       "solacode-lilypond",
       "profile-readme-garden",
