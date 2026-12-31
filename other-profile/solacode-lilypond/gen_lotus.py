@@ -171,29 +171,26 @@ def overlay(kind, cx, cy, r, c):
         paths.append(orbit)
         dots = f'<circle r="4.6" fill="{c["fire"]}"><animateMotion dur="12s" repeatCount="indefinite" path="{orbit}"/></circle>'
 
-    elif kind == "xstudio":
-        # Layered precision PDF pages + 9-tool modular corners
-        paths.append(f"M{cx-30:.1f},{cy-34:.1f} h46 l14,14 v54 h-60 Z")
-        paths.append(f"M{cx+16:.1f},{cy-34:.1f} v14 h14")
-        paths.append(f"M{cx-40:.1f},{cy-22:.1f} h10 M{cx-40:.1f},{cy-22:.1f} v60 h52")
+    elif kind == "nashirtech":
+        # Open interactive editorial folio + local AI radiant node star
+        paths.append(f"M{cx-42:.1f},{cy-24:.1f} Q{cx-20:.1f},{cy-32:.1f} {cx:.1f},{cy-20:.1f} Q{cx+20:.1f},{cy-32:.1f} {cx+42:.1f},{cy-24:.1f} V{cy+26:.1f} Q{cx+20:.1f},{cy+18:.1f} {cx:.1f},{cy+30:.1f} Q{cx-20:.1f},{cy+18:.1f} {cx-42:.1f},{cy+26:.1f} Z")
+        paths.append(f"M{cx:.1f},{cy-20:.1f} V{cy+30:.1f}")
         for j in range(3):
-            paths.append(f"M{cx-18:.1f},{cy-6+j*12:.1f} h34")
+            paths.append(f"M{cx-32:.1f},{cy-8+j*11:.1f} h22 M{cx+10:.1f},{cy-8+j*11:.1f} h22")
         dots = (
-            f'<circle cx="{cx+20:.1f}" cy="{cy-20:.1f}" r="4.2" fill="{c["fire"]}"/>'
-            f'<circle cx="{cx-28:.1f}" cy="{cy+26:.1f}" r="3.2" fill="{ink}"/>'
+            f'<circle cx="{cx:.1f}" cy="{cy-34:.1f}" r="4.4" fill="{c["fire"]}"/>'
+            f'<circle cx="{cx-22:.1f}" cy="{cy-30:.1f}" r="2.6" fill="{ink}"/>'
+            f'<circle cx="{cx+22:.1f}" cy="{cy-30:.1f}" r="2.6" fill="{ink}"/>'
         )
 
-    elif kind == "md-converter":
-        # Document streams converging into clean Markdown "#" structure
-        paths.append(f"M{cx-r*0.95:.1f},{cy-22:.1f} C{cx-10:.1f},{cy-22:.1f} {cx-16:.1f},{cy:.1f} {cx+8:.1f},{cy:.1f}")
-        paths.append(f"M{cx-r*0.95:.1f},{cy+22:.1f} C{cx-10:.1f},{cy+22:.1f} {cx-16:.1f},{cy:.1f} {cx+8:.1f},{cy:.1f}")
-        paths.append(f"M{cx-r*0.95:.1f},{cy:.1f} H{cx+8:.1f}")
-        # Crisp Markdown '#' glyph on right
-        hx = cx + 24
-        paths.append(f"M{hx-6:.1f},{cy-22:.1f} L{hx-12:.1f},{cy+22:.1f} M{hx+10:.1f},{cy-22:.1f} L{hx+4:.1f},{cy+22:.1f}")
-        paths.append(f"M{hx-18:.1f},{cy-8:.1f} H{hx+18:.1f} M{hx-20:.1f},{cy+8:.1f} H{hx+16:.1f}")
-        flow = f"M{cx-r*0.95:.1f},{cy:.1f} H{cx+10:.1f}"
-        dots = f'<circle r="4.2" fill="{c["fire"]}"><animateMotion dur="4.5s" repeatCount="indefinite" path="{flow}"/></circle>'
+    elif kind == "maghrebdata":
+        # Compass rose + rising indicator bars for Morocco's 12 regions
+        paths.append(f"M{cx:.1f},{cy-36:.1f} L{cx+9:.1f},{cy-9:.1f} L{cx+36:.1f},{cy:.1f} L{cx+9:.1f},{cy+9:.1f} L{cx:.1f},{cy+36:.1f} L{cx-9:.1f},{cy+9:.1f} L{cx-36:.1f},{cy:.1f} L{cx-9:.1f},{cy-9:.1f} Z")
+        paths.append(f"M{cx-28:.1f},{cy+32:.1f} H{cx+28:.1f}")
+        for j, bh in enumerate((12, 22, 16, 28, 20)):
+            bx = cx - 22 + j * 11
+            paths.append(f"M{bx:.1f},{cy+32:.1f} V{cy+32-bh:.1f}")
+        dots = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="{c["fire"]}"/>'
 
     else:  # chemify
         # Hexagonal benzene ring + inclined Bohr atomic orbitals + orbiting electron

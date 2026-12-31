@@ -4,9 +4,9 @@
     "interval_hours": 12,
     "cron": "0 */12 * * *",
     "mode": "sequential",
-    "current_theme": "profile-readme-swirl",
-    "current_index": 3,
-    "last_rotated": "2026-12-31T19:29:28.289919+00:00",
+    "current_theme": "solacode-readme-tapestry",
+    "current_index": 7,
+    "last_rotated": "2026-12-31T22:35:57.670168+00:00",
     "collection": [
       "solacode-lilypond",
       "profile-readme-garden",
@@ -15,6 +15,7 @@
       "solacode-lotus-readme",
       "solacode-readme-andalus",
       "solacode-readme-canopy",
+      "solacode-readme-tapestry",
       "solayman-tree-readme"
     ],
     "theme_metadata": {
@@ -59,6 +60,12 @@
         "description": "Organic tree canopy whose leaves swirl into golden phyllotaxis spirals, paired with 3x2 botanical project medallions.",
         "dark_bg": "#0c1810",
         "light_bg": "#f4f6e0"
+      },
+      "solacode-readme-tapestry": {
+        "name": "Tapestry Folio (Cross-Stitch Pattern Book)",
+        "description": "Counted cross-stitch dragon & citadel pattern chart, DMC floss organizer, animated sewing-needle journey sampler, and 2x3 stitched typographic project plates.",
+        "dark_bg": "#11161a",
+        "light_bg": "#f6f1e5"
       },
       "solayman-tree-readme": {
         "name": "Topographic Tree",
@@ -289,58 +296,58 @@
       "featured": true
     },
     {
-      "id": "xstudio",
+      "id": "nashirtech",
       "number": "04",
-      "title": "Xstudio",
-      "badge": "PDF Toolkit",
-      "subtitle": "Local-First Privacy PDF Studio (9 Utilities)",
-      "repo_slug": "xstudio",
-      "repo_url": "https://xstudio.solaymanbuilds.com",
-      "live_url": "https://xstudio.solaymanbuilds.com",
-      "display_url": "xstudio.solaymanbuilds.com",
-      "description": "Local-first, privacy-focused PDF toolkit featuring 9 utilities (split, merge, compress, rotate, PDF↔images, PDF-to-DOCX) with zero data retention.",
+      "title": "NashirTech",
+      "badge": "AI & Tech",
+      "subtitle": "Interactive Tech, Local AI & Systems Publication",
+      "repo_slug": "nashirtech",
+      "repo_url": "https://nashirtech.site",
+      "live_url": "https://nashirtech.site",
+      "display_url": "nashirtech.site",
+      "description": "Interactive Arabic & English tech publication with practical guides on Local AI, product craft, wealth systems, and automation.",
       "description_lines": [
-        "Privacy-first PDF studio with 9",
-        "local utilities & zero retention."
+        "Interactive tech publication &",
+        "guides on Local AI, craft & systems."
       ],
       "tags": [
         "Next.js",
-        "FastAPI",
-        "PyMuPDF",
-        "Docker"
+        "TypeScript",
+        "Local AI",
+        "Systems"
       ],
       "card_tags": [
         "Next.js",
-        "FastAPI",
-        "PyMuPDF"
+        "TypeScript",
+        "Local AI"
       ],
       "featured": true
     },
     {
-      "id": "md-converter",
+      "id": "maghrebdata",
       "number": "05",
-      "title": "MD Converter",
-      "badge": "AI Utility",
-      "subtitle": "Stateless Document-to-Markdown Engine for AI",
-      "repo_slug": "md-converter",
-      "repo_url": "https://mdconverter.solaymanbuilds.com",
-      "live_url": "https://mdconverter.solaymanbuilds.com",
-      "display_url": "mdconverter.solaymanbuilds.com",
-      "description": "Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows.",
+      "title": "Maghreb Data",
+      "badge": "Data Atlas",
+      "subtitle": "Morocco in Figures, Interactive Maps & Stories",
+      "repo_slug": "maghrebdata",
+      "repo_url": "https://maghrebdata.online",
+      "live_url": "https://maghrebdata.online",
+      "display_url": "maghrebdata.online",
+      "description": "Bilingual editorial data platform making 125+ official indicators and interactive 12-region maps of Morocco easy to explore.",
       "description_lines": [
-        "Turns PDF, DOCX & PPTX into clean",
-        "Markdown built for AI workflows."
+        "Bilingual Morocco data atlas with",
+        "125+ indicators & 12-region maps."
       ],
       "tags": [
         "Next.js",
-        "FastAPI",
-        "Tailwind",
-        "Docker"
+        "React",
+        "TypeScript",
+        "Maps"
       ],
       "card_tags": [
         "Next.js",
-        "FastAPI",
-        "Docker"
+        "TypeScript",
+        "Maps"
       ],
       "featured": true
     },

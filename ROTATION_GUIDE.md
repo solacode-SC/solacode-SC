@@ -2,7 +2,7 @@
 
 # Solayman El Mouden — Rotating Art Profile Gallery
 
-**8 Bespoke Vector Themes · 12-Hour Automated Rotation · 6 Live Deployed Products**
+**9 Bespoke Vector Themes · Manual Rotation (Auto-Switch Paused) · 6 Live Deployed Products**
 
 [![GitHub](https://img.shields.io/badge/GitHub-solacode--SC-12322c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/solacode-SC)
 [![Portfolio](https://img.shields.io/badge/Portfolio-solaymanbuilds.com-2f6f4f?style=for-the-badge&logo=safari&logoColor=white)](https://solaymanbuilds.com)
@@ -22,8 +22,8 @@ All **8 profile templates** highlight the same 6 live production applications po
 | **01** | **LeetResume** | `AI SaaS` | AI-powered LaTeX resume builder with isolated XeLaTeX PDF generation and DeepSeek AI refinement. | `Next.js` `PostgreSQL` `XeLaTeX` `DeepSeek` | [leetresume.solaymanbuilds.com ↗](https://leetresume.solaymanbuilds.com) |
 | **02** | **FastDL** | `Live Platform` | Stateless high-speed social media video downloader powered by FastAPI and yt-dlp with zero server storage or buffering. | `Next.js` `FastAPI` `yt-dlp` `Docker` | [fastdownloading.solaymanbuilds.com ↗](https://fastdownloading.solaymanbuilds.com) |
 | **03** | **Lazy Equation** | `Interactive` | Interactive digital museum and real-time canvas sandbox for exploring and visualizing math and physics formulas. | `React` `TypeScript` `Fastify` `Canvas` | [lazyequation.solaymanbuilds.com ↗](https://lazyequation.solaymanbuilds.com) |
-| **04** | **Xstudio** | `PDF Toolkit` | Local-first, privacy-focused PDF toolkit featuring 9 utilities (split, merge, compress, rotate, PDF↔images, PDF-to-DOCX) with zero data retention. | `Next.js` `FastAPI` `PyMuPDF` `Docker` | [xstudio.solaymanbuilds.com ↗](https://xstudio.solaymanbuilds.com) |
-| **05** | **MD Converter** | `AI Utility` | Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows. | `Next.js` `FastAPI` `Tailwind` `Docker` | [mdconverter.solaymanbuilds.com ↗](https://mdconverter.solaymanbuilds.com) |
+| **04** | **NashirTech** | `AI & Tech` | Interactive Arabic & English tech publication with practical guides on Local AI, product craft, wealth systems, and automation. | `Next.js` `TypeScript` `Local AI` `Systems` | [nashirtech.site ↗](https://nashirtech.site) |
+| **05** | **Maghreb Data** | `Data Atlas` | Bilingual editorial data platform making 125+ official indicators and interactive 12-region maps of Morocco easy to explore. | `Next.js` `React` `TypeScript` `Maps` | [maghrebdata.online ↗](https://maghrebdata.online) |
 | **06** | **Chemify** | `Science Lab` | Zero-dependency interactive chemistry platform with a periodic table explorer, stoichiometry reaction studio, and calculators. | `HTML` `CSS` `JavaScript` | [chemify.solaymanbuilds.com ↗](https://chemify.solaymanbuilds.com) |
 
 ---
@@ -119,12 +119,25 @@ Every **12 hours** (`0 */12 * * *`), GitHub Actions automatically advances to th
     </td>
     <td width="50%" valign="top">
       <h3>08 · Topographic Tree</h3>
-      <p><code>solayman-tree-readme</code> · 12h slot · Algorithmic topographic contours, growth rings &amp; 2×3 clickable live cards.</p>
+      <p><code>solayman-tree-readme</code> · Algorithmic topographic contours, growth rings &amp; 2×3 clickable live cards.</p>
       <a href="./other-profile/solayman-tree-readme/README.md">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./other-profile/solayman-tree-readme/assets/header-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="./other-profile/solayman-tree-readme/assets/header-light.svg">
           <img alt="Topographic Tree Theme" src="./other-profile/solayman-tree-readme/assets/header-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
+      <h3>09 · Tapestry Folio (Cross-Stitch Pattern Book) — Active Main Profile</h3>
+      <p><code>solacode-readme-tapestry</code> · Counted cross-stitch dragon &amp; citadel chart, DMC floss organizer, animated sewing-needle journey sampler &amp; 2×3 stitched typographic project plates.</p>
+      <a href="./other-profile/solacode-readme-tapestry/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./other-profile/solacode-readme-tapestry/assets/hero-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./other-profile/solacode-readme-tapestry/assets/hero-light.svg">
+          <img alt="Tapestry Folio Theme" src="./other-profile/solacode-readme-tapestry/assets/hero-dark.svg" width="100%">
         </picture>
       </a>
     </td>

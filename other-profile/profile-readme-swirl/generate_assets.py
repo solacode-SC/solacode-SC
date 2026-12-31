@@ -379,27 +379,24 @@ def motif(c, kind, idx):
             pts = [(x, 38 + amp * math.sin(x * freq + k) + 4 * math.sin(x * freq * 2.5)) for x in range(0, W + 1, 3)]
             o.append(f'<path d="{pts_path(pts)}" fill="none" stroke="{col}" stroke-width="1.35"/>')
         o.append(f'<path class="spin" d="{pts_path(spiral(212, 38, 24, 3.5))}" fill="none" stroke="{c["warm"]}" stroke-width="1.3"/>')
-    elif kind == "xstudio":
-        # 3x3 modular 9-utility PDF matrix with glowing active nodes
-        for col in range(3):
-            for row in range(3):
-                rx, ry = 148 + col * 34, 11 + row * 19
-                active = (col + row) % 3 == 0
-                o.append(
-                    f'<rect x="{rx}" y="{ry}" width="26" height="14" rx="2.5" '
-                    f'fill="{c["warm"] if active else c["card"]}" fill-opacity="{.85 if active else .9}" stroke="{p[(col+row)%4]}" stroke-width="1.1"/>'
-                )
-        for k in range(5):
-            o.append(f'<path d="M12 {14+k*12} C66 {14+k*12} 90 38 140 {18+k*10}" fill="none" stroke="{p[k%4]}" stroke-width="1.15" opacity=".75"/>')
-    elif kind == "md-converter":
-        # Converging document streams -> crisp Markdown "#" token bars
-        for dy in (-20, -10, 0, 10, 20):
-            d = f"M8 {38+dy} C76 {38+dy} 94 38 148 38"
-            o.append(f'<path d="{d}" fill="none" stroke="{p[abs(dy)//10 % 4]}" stroke-width="1.25" opacity=".85"/>')
-        o.append(f'<path class="dots" d="M8 38H154" fill="none" stroke="{c["warm"]}" stroke-width="2.6"/>')
-        o.append(f'<text x="174" y="47" font-size="30" font-weight="700" fill="{c["warm"]}">#</text>')
-        for r in range(3):
-            o.append(f'<rect x="204" y="{20+r*14}" width="{48-r*8}" height="6" rx="2" fill="{p[r]}" opacity=".85"/>')
+    elif kind == "nashirtech":
+        # Local AI neural spark radiating into crisp editorial folio columns
+        cx, cy = 78, 38
+        for a in range(0, 360, 45):
+            rad = math.radians(a)
+            o.append(f'<line x1="{cx + 8*math.cos(rad):.1f}" y1="{cy + 8*math.sin(rad):.1f}" x2="{cx + 26*math.cos(rad):.1f}" y2="{cy + 26*math.sin(rad):.1f}" stroke="{p[(a//45)%4]}" stroke-width="1.3" opacity=".85"/>')
+            o.append(f'<circle cx="{cx + 28*math.cos(rad):.1f}" cy="{cy + 28*math.sin(rad):.1f}" r="2.2" fill="{c["warm"]}"/>')
+        o.append(f'<circle class="pulse" cx="{cx}" cy="{cy}" r="6" fill="{c["warm"]}"/>')
+        for r in range(4):
+            o.append(f'<rect x="136" y="{14+r*14}" width="{102 - (r%2)*22}" height="7" rx="2.5" fill="{c["warm"] if r==0 else p[r%4]}" opacity=".85"/>')
+    elif kind == "maghrebdata":
+        # 12-region Moroccan data atlas: compass star + rising indicator columns & contour curve
+        pts = [(10 + i * 16, 60 - 24 * abs(math.sin(i * 0.45 + 0.4)) - (i % 3) * 6) for i in range(16)]
+        o.append(f'<path d="{pts_path(pts)}" fill="none" stroke="{c["warm"]}" stroke-width="1.6"/>')
+        for i, (bx, by) in enumerate(pts[1:13]):
+            o.append(f'<rect x="{bx-3:.1f}" y="{by:.1f}" width="6" height="{66-by:.1f}" rx="1.5" fill="{p[i%4]}" opacity=".78"/>')
+            o.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="2.2" fill="{c["warm"]}"/>')
+        o.append(f'<path class="spin" d="M228 16L232 28L244 32L232 36L228 48L224 36L212 32L224 28Z" fill="none" stroke="{c["warm"]}" stroke-width="1.2"/>')
     else:  # chemify
         # Atomic orbital ellipses + hexagonal molecular lattice
         cx, cy = 192, 38

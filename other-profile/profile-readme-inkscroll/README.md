@@ -57,15 +57,15 @@
   <img alt="Lazy Equation — Interactive digital museum and real-time canvas sandbox for exploring and visualizing math and physics formulas." src="assets/card-lazy-equation-light.svg" width="32%">
 </picture></a>
 
-<a href="https://xstudio.solaymanbuilds.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-xstudio-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-xstudio-light.svg">
-  <img alt="Xstudio — Local-first, privacy-focused PDF toolkit featuring 9 utilities (split, merge, compress, rotate, PDF↔images, PDF-to-DOCX) with zero data retention." src="assets/card-xstudio-light.svg" width="32%">
+<a href="https://nashirtech.site"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-nashirtech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-nashirtech-light.svg">
+  <img alt="NashirTech — Interactive Arabic &amp; English tech publication with practical guides on Local AI, product craft, wealth systems, and automation." src="assets/card-nashirtech-light.svg" width="32%">
 </picture></a>
-<a href="https://mdconverter.solaymanbuilds.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-md-converter-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-md-converter-light.svg">
-  <img alt="MD Converter — Stateless document-to-Markdown converter turning PDF, DOCX, and PPTX files into clean Markdown for AI workflows." src="assets/card-md-converter-light.svg" width="32%">
+<a href="https://maghrebdata.online"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-maghrebdata-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-maghrebdata-light.svg">
+  <img alt="Maghreb Data — Bilingual editorial data platform making 125+ official indicators and interactive 12-region maps of Morocco easy to explore." src="assets/card-maghrebdata-light.svg" width="32%">
 </picture></a>
 <a href="https://chemify.solaymanbuilds.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-chemify-dark.svg">

@@ -1,9 +1,8 @@
 name: Rotate Profile README
 
+# Automatic scheduled rotation is paused — keeping the active main profile theme locked.
+# Trigger manually via Actions -> "Rotate Profile README" -> "Run workflow" whenever you want to switch.
 on:
-  schedule:
-    # Auto-rotate based on interval in profile-data.json
-    - cron: '0 */12 * * *'
   workflow_dispatch:
     inputs:
       theme:
@@ -14,9 +13,6 @@ on:
         description: 'Force rotation even if not scheduled'
         type: boolean
         default: true
-  push:
-    paths:
-      - 'profile-data.json'
 
 permissions:
   contents: write
